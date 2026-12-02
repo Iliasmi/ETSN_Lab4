@@ -7,8 +7,8 @@ public class Search {
     public static void main(String[] args) {
         // Aufruf: java Search <pattern> <file>
         if (args.length != 2) {
-            System.out.println("Usage: java Search <pattern> <file>");
-            return;
+            System.err.println("Usage: java Search <pattern> <file>");
+            System.exit(1);
         }
 
         String pattern = args[0];
